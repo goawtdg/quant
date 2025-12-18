@@ -1,0 +1,30 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+sqlalchemy==2.0.23
+pydantic==2.5.1
+pydantic-settings==2.1.0
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+python-dotenv
+pandas
+numpy
+ta-lib
+python-dateutil
+tushare==1.2.89
+pymysql==1.1.0
+cryptography==41.0.5
+# 添加图表相关依赖
+matplotlib
+mplfinance
+# 添加缓存相关依赖
+redis==5.0.1
+# 添加其他数据源依赖
+akshare
+baostock
+yfinance
+# 添加AI分析相关依赖
+scikit-learn
+statsmodels
+tensorflow 
